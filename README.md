@@ -88,8 +88,6 @@ Rent-Par Mobile App Test Cases Vehicles Page.xlsx
 
 **Gurunath Mule**
 
-QA Intern | Manual Testing
-
 ---
 
 ## ⭐ Purpose
